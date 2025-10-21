@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style-type: none;
+}
+
+*{
+    padding: 0px 0px;
+    margin: auto 0 auto 0;
+}
+
+body{
+    background-color: #e5e5e5;
+}
+
+.continer{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0px 0px;
+    background-color: #fff;
+}
+
+.main{
+    background-image: url(./images/HERO\ IMG.png);
+    width: 1440px;
+    height: 800px;
+}
+
+.navbar{
+    display: flex;
+}
+
+.nav_img{
+    width: 100px;
+height: 68px;
+margin-top: 50px;
+margin-left: 165px;
+
+}
+
+.nav_ul{
+    display: flex;
+    gap: 30px;
+    margin-left: 260px;
+    margin-top: 55px;
+    list-style-type: none;
+}
+
+.nal_li{
+font-family: Open Sans;
+font-weight: 700;
+font-size: 14px;
+color: aliceblue;
+}
+
+.nal_li_img_1{
+    width: 1px;
+height: 51px;
+}
+
+.nav_li_number{
+    display: flex;
+    gap: 10px;
+}
+
+.nav_li_number_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 14px;
+}
+
+.nav_call_number{
+    font-family: Open Sans;
+font-weight: 700;
+font-size: 18px;
+}
+
+.nav_li_button{
+    width: 157px;
+height: 47px;
+margin-left: 10px;
+background: rgba(255, 116, 0, 1);
+border: none;
+
+font-family: Open Sans;
+font-weight: 700;
+font-size: 14px;
+color: aliceblue;
+}
+
+.main_title{
+    width: 556px;
+height: 179px;
+margin-top: 200px;
+margin-left: 175px;
+}
+
+.main_title_h2{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 50px;
+color: rgba(214, 126, 53, 1);
+margin-left: 30px;
+}
+
+.main_title_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 80px;
+color: rgba(214, 126, 53, 1);
+}
+
+.main_title_div{
+    display: flex;
+    gap: 8px;
+    margin-left: 95px;
+}
+
+.main_title_line{
+    width: 61px;
+height: 2px;
+}
+
+.main_title_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 18px;
+color: aliceblue;
+margin-top: 10px;
+}
+
+.main_title_button{
+        width: 137px;
+height: 47px;
+margin-left: 10px;
+background: rgba(255, 116, 0, 1);
+border: none;
+margin-left: 180px;
+margin-top: 20px;
+
+font-family: Open Sans;
+font-weight: 700;
+font-size: 14px;
+color: aliceblue;
+}
+
+.product{
+    width: 1440px;
+    height: 950px;
+}
+
+.product_cards{
+    display: flex;
+    gap: 30px;
+    margin-left: 165px;
+    margin-top: -100px;
+    margin-bottom: 150px;
+}
+
+.product_card_1{
+    width: 350px;
+height: 330px;
+box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+background-color: #fff;
+}
+
+.product_card_img{
+    margin-left: 131px;
+    margin-top: 40px;
+    margin-bottom: 5px;
+}
+
+.product_card_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 26px;
+text-align: center;
+}
+
+.product_card_p{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 26px;
+text-align: center;
+margin-top: 20px;
+color: rgba(34, 34, 34, 0.733);
+}
+
+.product_title{
+    width: 444px;
+height: 422px;
+margin-left: 166px;
+margin-top: 20px;
+}
+
+.product_title_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 54px;
+text-align: center;
+}
+
+.product_title_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 16px;
+text-align: center;
+margin-top: 22px;
+color: rgba(34, 34, 34, 0.733);
+}
+
+.produt_title_numbers{
+    display: flex;
+    gap: 30px;
+    margin-left: 74px;
+    margin-top: 80px;
+}
+
+.product_number_1{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 40px;
+text-align: center;
+color: rgba(188, 144, 96, 1);
+}
+
+.product_number_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+
+}
+
+.product_display_flex{
+    display: flex;
+    gap: 110px;
+}
+
+.product_main_img{
+    margin-bottom: 100px;
+}
+
+.product_section_2{
+    background-image: url(./images/bg.png);
+    width: 1440px;
+    height: 357px;
+    display: flex;
+    margin-top: 140px;
+    gap: 330px;
+}
+
+.product_section_titles{
+    width: 601px;
+height: 173px;
+margin-left: 165px;
+}
+
+.product_section_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 52px;
+color: rgba(214, 126, 52, 1);
+}
+
+.product_section_p{
+    font-family: Open Sans;
+font-weight: 700;
+font-size: 24px;
+margin-top: 18px;
+color: #fff;
+}
+
+.pro_sect_button{
+    width: 157px;
+height: 47px;
+background: rgba(255, 116, 0, 1);
+border: none;
+
+font-family: Open Sans;
+font-weight: 700;
+font-size: 14px;
+color: #fff;
+}
+
+.menu_section{
+    width: 1440px;
+    height: 860px;
+}
+
+.menu_section_title{
+    width: 1129px;
+height: 679px;
+margin-top: 130px;
+margin-left: 165px;
+}
+
+.menu_section_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 54px;
+text-align: center;
+}
+
+.menu_section_display_flex{
+    display: flex;
+    gap: 21px;
+    margin-top: 139px;
+}
+
+.menu_section_images{
+    display: flex;
+    gap: 22px;
+}
+
+.menu_section_p{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 26px;
+margin-top: 130px;
+}
+
+.menu_section_p1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 26px;    
+margin-top: -15px;
+}
+
+.menu_img_1{
+    width: 445px;
+height: 478px;
+}
+
+.menu_img_2{
+    width: 160px;
+height: 140px;
+margin-top: 22px;
+}
+
+.menu_img_3{
+    margin-top: 5px;
+}
+
+.middle_section{
+    background-image: url(./images/bar-1869656_1920\ 2.png);
+    width: 1440px;
+    height: 1035px;
+}
+
+.middle_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 54px;
+color: #fff;
+margin-left: 585px;
+}
+
+.middle_section_cards{
+    display: flex;
+    margin-left: 165px;
+    gap: 30px;
+    margin-top: 140px;
+}
+
+.middle_section_card_1{
+    width: 350px;
+height: 510px;
+background-color: #fff;
+}
+
+.mid_sect_card_img{
+    margin-left: 62.5px;
+    margin-top: 80px;
+}
+
+.d_f{
+    display: flex;
+}
+
+.mid_sect_card_img_2{
+    margin-top: 210px;
+    margin-left: -95px;
+}
+
+.mid_sect_card_img_p{
+    margin-top: 210px;
+    margin-left: -67px;
+    font-family: Cookie;
+font-weight: 400;
+font-size: 30px;
+color: #fff;
+}
+
+.middle_section_card_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 26px;
+text-align: center;
+margin-top: 15px;
+}
+
+.middle_section_card_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 16px;
+text-align: center;
+margin-top: 15px;
+}
+
+.middle_section_card_button{
+    width: 220px;
+height: 50px;
+margin-left: 75px;
+border: none;
+background-color: rgba(214, 126, 52, 1);
+margin-top: 13px;
+box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.25);
+
+font-family: Open Sans;
+font-weight: 700;
+font-size: 16px;
+color: #fff;
+text-align: center;
+}
+
+.d_f_1{
+    display: flex;
+    margin-top: -30px;
+}
+
+.middle_sect_card_img_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 13px;
+margin-left: 10px;
+margin-top: -30px;
+}
+
+.orta_section{
+    width: 1440px;
+height: 550px;
+border: 1px solid #e5e5e5;
+background-color: #e5e5e5;
+}
+
+.orta_section_p{
+    font-family: Open Sans;
+font-weight: 400;
+font-style: italic;
+font-size: 20px;
+text-align: center;
+margin-top: 100px;
+}
+
+.orta_section_img{
+    width: 100px;
+height: 100px;
+margin-left: 670px;
+margin-top: 20px;
+}
+
+.orta_section_h1{
+    font-family: Open Sans;
+font-weight: 600;
+font-size: 20px;
+margin-left: 661px;
+margin-top: 10px;
+}
+
+.orta_section_h2{
+    font-family: Open Sans;
+font-weight: 400;
+font-size: 20px;
+margin-left: 675px;
+margin-top: 8px;
+}
+
+.orta_d_f{
+    display: flex;
+gap: 3px;
+margin-left: 710px;
+margin-top: 10px;
+}
+
+.orta_img{
+width: 5px;
+height: 5px;
+}
+
+.orta_img_1{
+    width: 7px;
+    height: 7px;
+    margin-top: 8px;
+}
+
+.image_section_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 54px;
+margin-left: 576px;
+margin-top: 120px;
+}
+
+.image_section_df{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.image_section_df_1{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.img_sect_d_f{
+    display: flex;
+    gap: 30px;
+    margin-left: 135px;
+    margin-top: 70px;
+}
+
+.img_cards_sect_h1{
+    font-family: Tinos;
+font-weight: 400;
+font-size: 54px;
+margin-left: 558px;
+margin-top: 100px;
+}
+
+.img_card_sect_d_f{
+    width: 1110px;
+    display: flex;
+    margin-left: 165px;
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.oqq{
+    width: 1440px;
+    height: 90px;
+}
+
+.finaly{
+    background-image: url(./images/MAKE\ A\ RESERVATION.png);
+    width: 1440px;
+    height: 732px;
+}
+
+.qizil_img_sect{
+    display: flex;
+}
+
+.img_sect_qizil{
+    margin-top: 70px;
+}
+
+.qizil{
+    width: 30px;
+height: 100px;
+}
+
+.img_sect_qizil_1{
+    margin-top: 70px;
+}
+
+.qizil_1{
+    width: 30px;
+    height: 100px;
+    margin-left: 135px;
+}
